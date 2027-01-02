@@ -4,6 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Soufiane%20Elqasemy&fontSize=54&fontAlignY=38&color=0:020617,35:0f172a,70:0891b2,100:22d3ee&fontColor=ffffff&desc=Cybersecurity%20%7C%20Backend%20%7C%20Cloud%20%7C%20DevOps&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Soufiane Elqasemy" />
 
 [![GitHub](https://img.shields.io/badge/GITHUB-Follow-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soufianelqasemy)
+[![CV](https://img.shields.io/badge/CV-View-0891b2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Soufiane-Elqasemy-CV.pdf)
 [![Profile Views](https://komarev.com/ghpvc/?username=soufianelqasemy&style=for-the-badge&color=0891b2&label=PROFILE+VISITS)](https://github.com/soufianelqasemy)
 
 </div>
