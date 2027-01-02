@@ -74,7 +74,7 @@ philosophy:
 
 <div align="center">
 
-**Open to cybersecurity, backend, cloud, DevOps, research, and collaboration opportunities.**
+**Open to cybersecurity collaboration opportunities.**
 
 <a href="https://github.com/soufianelqasemy">
   <img src="https://img.shields.io/badge/GitHub-Open%20Source%20Channel-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
