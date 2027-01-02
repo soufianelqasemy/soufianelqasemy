@@ -3,7 +3,6 @@
 <!-- Futuristic profile header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Soufiane%20Elqasemy&fontSize=54&fontAlignY=38&color=0:020617,35:0f172a,70:0891b2,100:22d3ee&fontColor=ffffff&desc=Cybersecurity%20%7C%20Backend%20%7C%20Cloud%20%7C%20DevOps&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Soufiane Elqasemy" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Universe-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white)](https://soufianesportfolio.netlify.app)
 [![GitHub](https://img.shields.io/badge/GITHUB-Follow-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soufianelqasemy)
 [![Profile Views](https://komarev.com/ghpvc/?username=soufianelqasemy&style=for-the-badge&color=0891b2&label=PROFILE+VISITS)](https://github.com/soufianelqasemy)
 
@@ -36,7 +35,7 @@ philosophy:
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AE?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -65,7 +64,6 @@ philosophy:
 | [**Wazuh Dashboard**](https://github.com/soufianelqasemy/wazuh-dashboard) | Security monitoring dashboard powered by Wazuh. |
 | [**NOCA**](https://github.com/soufianelqasemy/NOCA) | NVIDIA Open Computer Agent fork for desktop, browser, and terminal workflows. |
 | [**Graph Visualization**](https://github.com/soufianelqasemy/DS_Conception_Algorithme_2024) | Interactive graph visualization and algorithm animation project. |
-| [**Curriculum Vitae**](https://github.com/soufianelqasemy/CV) | Public resume and professional profile. |
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> &nbsp; Open Channel
 
@@ -73,9 +71,6 @@ philosophy:
 
 **Open to cybersecurity, backend, cloud, DevOps, research, and collaboration opportunities.**
 
-<a href="https://soufianesportfolio.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-Explore%20the%20System-0891B2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-</a>
 <a href="https://github.com/soufianelqasemy">
   <img src="https://img.shields.io/badge/GitHub-Open%20Source%20Channel-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
