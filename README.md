@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Futuristic profile header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Soufiane%20Elqasemy&fontSize=54&fontAlignY=38&color=0:020617,35:0f172a,70:0891b2,100:22d3ee&fontColor=ffffff&desc=Cybersecurity%20%7C%20Backend%20%7C%20Cloud%20%7C%20DevOps&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Soufiane Elqasemy" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Soufiane%20Elqasemy&fontSize=54&fontAlignY=38&color=0:020617,35:0f172a,70:0891b2,100:22d3ee&fontColor=ffffff&desc=Cybersecurity%20%7C%20Threat%20Defense%20%7C%20Security%20Engineering&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Soufiane Elqasemy" />
 
 [![GitHub](https://img.shields.io/badge/GITHUB-Follow-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soufianelqasemy)
 [![CV](https://img.shields.io/badge/CV-View-0891b2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Soufiane-Elqasemy-CV.pdf)
@@ -15,13 +15,13 @@
 name: Soufiane Elqasemy
 role: Cybersecurity Student @ ENSIASD
 mission: Build secure, reliable and automated digital systems
-status: "Engineering the next layer of trust"
+status: "Open to cybersecurity opportunities"
 
 current_operations:
-  - Cloud security and security architecture
-  - Java and Spring Boot backend engineering
-  - DevOps automation and infrastructure
+  - Cloud and infrastructure security
   - Defensive security and threat analysis
+  - Security monitoring and incident response
+  - Security automation and architecture
 
 philosophy:
   - Design for resilience
@@ -38,14 +38,11 @@ philosophy:
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AE?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
 
@@ -67,14 +64,12 @@ philosophy:
 | [**Cloud Encryption Security Analysis**](https://github.com/soufianelqasemy/cloud-encryption-security-analysis) | Security research and analysis of cloud encryption practices. |
 | [**Malicious Domain Classification**](https://github.com/soufianelqasemy/Malicious-Domain-Classification) | Machine-learning approach to identifying malicious domains. |
 | [**Wazuh Dashboard**](https://github.com/soufianelqasemy/wazuh-dashboard) | Security monitoring dashboard powered by Wazuh. |
-| [**NOCA**](https://github.com/soufianelqasemy/NOCA) | NVIDIA Open Computer Agent fork for desktop, browser, and terminal workflows. |
-| [**Graph Visualization**](https://github.com/soufianelqasemy/DS_Conception_Algorithme_2024) | Interactive graph visualization and algorithm animation project. |
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> &nbsp; Open Channel
 
 <div align="center">
 
-**Open to cybersecurity collaboration opportunities.**
+**Open to cybersecurity opportunities only:** internships, entry-level roles, and security-focused collaborations.
 
 <a href="https://github.com/soufianelqasemy">
   <img src="https://img.shields.io/badge/GitHub-Open%20Source%20Channel-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
