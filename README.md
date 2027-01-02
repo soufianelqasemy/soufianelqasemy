@@ -29,6 +29,10 @@ philosophy:
   - Learn, build, document, repeat
 ```
 
+## <img src="https://media.giphy.com/media/IdyAQJVN2kVPNUrojM/giphy.gif" width="28"> &nbsp; English CV
+
+[![Download CV](https://img.shields.io/badge/Download-English%20CV-0891b2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Soufiane-Elqasemy-CV.pdf)
+
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26"> &nbsp; Technology Stack
 
 <div align="center">
