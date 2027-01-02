@@ -13,7 +13,7 @@
 
 ```yaml
 name: Soufiane Elqasemy
-role: Cybersecurity Student @ ENSIASD
+role: Cybersecurity Engineer
 mission: Build secure, reliable and automated digital systems
 status: "Open to cybersecurity opportunities"
 
@@ -69,7 +69,7 @@ philosophy:
 
 <div align="center">
 
-**Open to cybersecurity opportunities only:** internships, entry-level roles, and security-focused collaborations.
+**Open to cybersecurity opportunities and security-focused collaborations.**
 
 <a href="https://github.com/soufianelqasemy">
   <img src="https://img.shields.io/badge/GitHub-Open%20Source%20Channel-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
